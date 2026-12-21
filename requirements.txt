@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+transformers==4.46.3
+pillow
+imagehash
+nbformat
+ipykernel
